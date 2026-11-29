@@ -1,0 +1,21 @@
+body {
+    background-color: #110909;
+    color: #d1cfb8;
+}
+
+.meter {
+    width: 40px;
+    height: 200px;
+    background-color: #4b3636;
+    display: flex;
+    align-items: flex-end;
+    margin: 5px;
+}
+
+
+.equilizerBalken {
+    width: 40px;
+    height: 20px;
+    background-color: #f1e646;
+    transition: height 200ms;
+}
