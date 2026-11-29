@@ -1,25 +1,87 @@
 <!DOCTYPE html>
 <html lang="de">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <title>Frida und Leonies Projekt</title>
-        <link rel="stylesheet" href="Wasser-Instrument_style.css">
-        <script src="Wasser-Instrument_code.js" defer></script>
-    </head>
-    <body>
+    <title>Frida und Leonies Projekt</title>
+    <link rel="stylesheet" href="Wasser-Instrument_style.css">
+    <script src="Wasser-Instrument_code.js" defer></script>
+</head>
+<body>
+    <!--Audio fügen wir später noch ein-->
+    <audio id="Audio1-in-html" src="ton1.mp3" loop></audio>
+    <audio id="Audio2-in-html" src="ton2.mp3" loop></audio>
+    <audio id="Audio3-in-html" src="ton3.mp3" loop></audio>
+    <audio id="Audio4-in-html" src="ton4.mp3" loop></audio>
+    <audio id="Audio5-in-html" src="ton5.mp3" loop></audio>
+    <audio id="Audio6-in-html" src="ton6.mp3" loop></audio>
+    <audio id="Audio7-in-html" src="ton7.mp3" loop></audio>
+    <audio id="Audio8-in-html" src="ton8.mp3" loop></audio>
+    <audio id="Audio9-in-html" src="ton9.mp3" loop></audio>
+
+    <!--Balken für die einzelnen Töne-->
+    <div class="meterGruppe">
         <div class="meter" id="meter1">
-            <div class="equilizerBalken"></div>
+            <div class="equilizerBalken" id="equilizerBalken1"></div>
         </div>
+        <span class="noteName">C</span>
+    </div>
+
+    <div class="meterGruppe">
         <div class="meter" id="meter2">
-            <div class="equilizerBalken"></div>
+            <div class="equilizerBalken" id="equilizerBalken2"></div>
         </div>
+        <span class="noteName">D</span>
+    </div>
+
+    <div class="meterGruppe">
         <div class="meter" id="meter3">
-            <div class="equilizerBalken"></div>
+            <div class="equilizerBalken" id="equilizerBalken3"></div>
         </div>
+        <span class="noteName">E</span>
+    </div>
+
+    <div class="meterGruppe">
         <div class="meter" id="meter4">
-            <div class="equilizerBalken"></div>
+            <div class="equilizerBalken" id="equilizerBalken4"></div>
         </div>
-    </body>
+        <span class="noteName">F</span>
+    </div>
+
+    <div class="meterGruppe">
+        <div class="meter" id="meter5">
+            <div class="equilizerBalken" id="equilizerBalken5"></div>
+        </div>
+        <span class="noteName">G</span>
+    </div>
+
+    <div class="meterGruppe">
+        <div class="meter" id="meter6">
+            <div class="equilizerBalken" id="equilizerBalken6"></div>
+        </div>
+        <span class="noteName">A</span>
+    </div>
+
+    <div class="meterGruppe">
+        <div class="meter" id="meter7">
+            <div class="equilizerBalken" id="equilizerBalken7"></div>
+        </div>
+        <span class="noteName">H</span>
+    </div>
+
+    <div class="meterGruppe">
+        <div class="meter" id="meter8">
+            <div class="equilizerBalken" id="equilizerBalken8"></div>
+        </div>
+        <span class="noteName">C</span>
+    </div>
+
+    <div class="meterGruppe">
+        <div class="meter" id="meter9">
+            <div class="equilizerBalken" id="equilizerBalken9"></div>
+        </div>
+        <span class="noteName">D</span>
+    </div>
+</body>
 </html>
