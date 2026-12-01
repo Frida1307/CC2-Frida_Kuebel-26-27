@@ -1,6 +1,6 @@
 # CC2-Frida_Kuebel-26-27
-https://developer.mozilla.org/de/docs/Web/Media/Guides/Audio_and_video_delivery/Cross-browser_audio_basics
-<script src="https://unpkg.com/tone"></script>
+https://developer.mozilla.org/de/docs/Web/Media/Guides/Audio_and_video_delivery/Cross-browser_audio_basics <br>
+<script src="https://unpkg.com/tone"></script> <br>
 
 sounds: <br>
 [tagesschau-intro.mp3](https://github.com/user-attachments/files/35673154/tagesschau-intro.mp3)
