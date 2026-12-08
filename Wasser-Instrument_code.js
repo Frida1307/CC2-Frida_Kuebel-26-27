@@ -7,7 +7,7 @@ const audio = Array.from({ length: 10 }, (_, i) =>
     document.getElementById(`Audio${i}-in-html`)
 );
 
-document.addEventListener("keydown", (event) => {
+window.addEventListener("keydown", (event) => {
     //"i" wird definiert. Gedrückte Taste wird in eine Zahl umgewandelt und um 1 reduziert, da die Indexe bei 0 beginnen.
     const i = Number(event.key);
     if (i < 0 || i > 9 || event.repeat) return;
