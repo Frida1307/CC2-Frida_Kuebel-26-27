@@ -25,3 +25,10 @@ document.addEventListener("keyup", (event) => {
   audio[i].pause();
   audio[i].currentTime = 0;
 });
+
+const player = new Tone.Player(
+"https://github.com/Frida1307/CC2-Frida_Kuebel-26-27/blob/main/Sounds/Wasserglas%20Finger%2014%20C%20gut.wav"
+).toDestination();
+Tone.loaded().then(() => {
+player.start();
+});
