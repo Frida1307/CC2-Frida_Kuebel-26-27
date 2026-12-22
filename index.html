@@ -7,7 +7,7 @@
         <title>Frida und Leonies Projekt</title>
         <link rel="stylesheet" href="Wasser-Instrument_style.css">
         <script src="Wasser-Instrument_code.js" defer></script>
-        <script src="http://unpkg.com/tone"></script>
+
     </head>
     <body>
         <!--Audio fügen wir später noch ein-->
@@ -19,14 +19,15 @@
         <audio id="Audio6-in-html" src="Sounds/A-Ton.wav" loop></audio>
         <audio id="Audio7-in-html" src="Sounds/H-Ton.wav" loop></audio>
 
+
         <!--Balken für die einzelnen Töne-->
         <div class="meterGruppe">
             <div class="meter">
                 <div class="equilizerBalken" id="equilizerBalken1"></div>
-                <div class="equilizerBalken"></div>
-                <div class="equilizerBalken"></div>
-                <div class="equilizerBalken"></div>
-                <div class="equilizerBalken"></div>
+                <div class="equilizerBalken" id="equilizerBalkenC4"></div>
+                <div class="equilizerBalken" id="equilizerBalkenC3"></div>
+                <div class="equilizerBalken" id="equilizerBalkenC2"></div>
+                <div class="equilizerBalken" id="equilizerBalkenC1"></div>
             </div>
             <span class="noteName">C</span>
         </div>
@@ -34,10 +35,10 @@
         <div class="meterGruppe">
             <div class="meter" id="meter2">
                 <div class="equilizerBalken" id="equilizerBalken2"></div>
-                <div class="equilizerBalken"></div>
-                <div class="equilizerBalken"></div>
-                <div class="equilizerBalken"></div>
-                <div class="equilizerBalken"></div>
+                <div class="equilizerBalken" id="equilizerBalkenD4"></div>
+                <div class="equilizerBalken" id="equilizerBalkenD3"></div>
+                <div class="equilizerBalken" id="equilizerBalkenD2"></div>
+                <div class="equilizerBalken" id="equilizerBalkenD1"></div>
             </div>
             <span class="noteName">D</span>
         </div>
@@ -45,10 +46,10 @@
         <div class="meterGruppe">
             <div class="meter" id="meter3">
                 <div class="equilizerBalken" id="equilizerBalken3"></div>
-                <div class="equilizerBalken"></div>
-                <div class="equilizerBalken"></div>
-                <div class="equilizerBalken"></div>
-                <div class="equilizerBalken"></div>
+                <div class="equilizerBalken" id="equilizerBalkenE4"></div>
+                <div class="equilizerBalken" id="equilizerBalkenE3"></div>
+                <div class="equilizerBalken" id="equilizerBalkenE2"></div>
+                <div class="equilizerBalken" id="equilizerBalkenE1"></div>
             </div>
             <span class="noteName">E</span>
         </div>
@@ -56,10 +57,10 @@
         <div class="meterGruppe">
             <div class="meter" id="meter4">
                 <div class="equilizerBalken" id="equilizerBalken4"></div>
-                <div class="equilizerBalken"></div>
-                <div class="equilizerBalken"></div>
-                <div class="equilizerBalken"></div>
-                <div class="equilizerBalken"></div>
+                <div class="equilizerBalken" id="equilizerBalkenF4"></div>
+                <div class="equilizerBalken" id="equilizerBalkenF3"></div>
+                <div class="equilizerBalken" id="equilizerBalkenF2"></div>
+                <div class="equilizerBalken" id="equilizerBalkenF1"></div>
             </div>
             <span class="noteName">F</span>
         </div>
@@ -67,32 +68,32 @@
         <div class="meterGruppe">
             <div class="meter" id="meter5">
                 <div class="equilizerBalken" id="equilizerBalken5"></div>
-                <div class="equilizerBalken"></div>
-                <div class="equilizerBalken"></div>
-                <div class="equilizerBalken"></div>
-                <div class="equilizerBalken"></div>
+                <div class="equilizerBalken" id="equilizerBalkenG4"></div>
+                <div class="equilizerBalken" id="equilizerBalkenG3"></div>
+                <div class="equilizerBalken" id="equilizerBalkenG2"></div>
+                <div class="equilizerBalken" id="equilizerBalkenG1"></div>
             </div>
             <span class="noteName">G</span>
         </div>
 
         <div class="meterGruppe">
             <div class="meter" id="meter6">
+                <div class="equilizerBalken" id="equilizerBalkenA5"></div>
                 <div class="equilizerBalken" id="equilizerBalken6"></div>
-                <div class="equilizerBalken"></div>
-                <div class="equilizerBalken"></div>
-                <div class="equilizerBalken"></div>
-                <div class="equilizerBalken"></div>
+                <div class="equilizerBalken" id="equilizerBalkenA3"></div>
+                <div class="equilizerBalken" id="equilizerBalkenA2"></div>
+                <div class="equilizerBalken" id="equilizerBalkenA1"></div>
             </div>
             <span class="noteName">A</span>
         </div>
 
         <div class="meterGruppe">
             <div class="meter" id="meter7">
+                <div class="equilizerBalken" id="equilizerBalkenH5"></div>
                 <div class="equilizerBalken" id="equilizerBalken7"></div>
-                <div class="equilizerBalken"></div>
-                <div class="equilizerBalken"></div>
-                <div class="equilizerBalken"></div>
-                <div class="equilizerBalken"></div>
+                <div class="equilizerBalken" id="equilizerBalkenH3"></div>
+                <div class="equilizerBalken" id="equilizerBalkenH2"></div>
+                <div class="equilizerBalken" id="equilizerBalkenH1"></div>
             </div>
             <span class="noteName">H</span>
         </div>
